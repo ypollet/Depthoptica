@@ -1,3 +1,7 @@
+# Demo
+
+You can find here a [live demo](https://test-orthancproxy.africamuseum.be/depthoptica/ui/index.html?series=8bbd2b62-46c3bf9b-d67b4f9c-4c1cf223-5d8967c4)
+
 # Depthoptica (core)
 
 Depthoptica rebuilt on [`core/`](../core): the viewers, landmark and distance lists, menu, models and data layer come from `optica-core` and `optica_core`; this folder only keeps what is specific to images with a depth map.
